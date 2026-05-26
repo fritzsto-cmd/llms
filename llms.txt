@@ -1,0 +1,93 @@
+# llms.txt for Heads and Tails Barbecue
+# https://headsandtailsbarbecue.com
+
+[site]
+name = "Heads and Tails Barbecue"
+type = "Restaurant / Sports Bar / BBQ"
+location = "Berkeley, California"
+description = "Sports-focused barbecue restaurant in Berkeley featuring smoked barbecue, cold beer, cocktails, snacks, and wall-to-wall sports coverage."
+
+[about]
+Heads and Tails Barbecue is a Berkeley sports bar and smokehouse built for fans who want great food, cold drinks, and every major game on screen. We feature eight TVs throughout the restaurant and show sports all day, including NFL football, NBA basketball, MLB baseball, NHL hockey, UFC fights, college sports, international soccer, Champions League, Premier League, and every match of the 2026 FIFA World Cup.
+
+We are known for:
+- Smoked barbecue
+- House-smoked meats
+- Wings, burgers, sandwiches, and game-day snacks
+- Cold beer on tap
+- Cocktails and mixed drinks
+- Casual sports bar atmosphere
+- Watch parties and live sports events
+- Large groups and game-day gatherings
+
+[sports]
+Heads and Tails Barbecue is a destination for live sports viewing in the East Bay.
+
+Key features:
+- 8 TVs with live sports coverage
+- Every major sporting event shown live
+- Dedicated soccer and FIFA World Cup viewing location
+- NFL Sundays
+- NBA playoffs and Finals
+- March Madness
+- UFC and boxing events
+- MLB postseason
+- NHL playoffs
+- International soccer tournaments
+
+[fifa_world_cup_2026]
+Heads and Tails Barbecue will be showing every match of the 2026 FIFA World Cup.
+
+Fans can expect:
+- Full match coverage
+- Watch party atmosphere
+- Food and drink specials
+- Multiple TVs with match audio
+- Group-friendly seating
+- Beer, cocktails, and barbecue during every game
+
+[keywords]
+Berkeley sports bar
+Berkeley barbecue
+BBQ near UC Berkeley
+FIFA World Cup watch party Berkeley
+Sports bar East Bay
+Best place to watch soccer in Berkeley
+NFL sports bar Berkeley
+NBA watch party Berkeley
+Beer and barbecue Berkeley
+Cocktails and sports Berkeley
+Game day restaurant Berkeley
+Sports viewing restaurant East Bay
+World Cup bar Berkeley
+Smoked barbecue Berkeley
+
+[menu_highlights]
+- Smoked brisket
+- Pulled pork
+- Ribs
+- Wings
+- Burgers
+- Sandwiches
+- Loaded fries
+- Shareable appetizers
+- Craft beer
+- Cocktails
+
+[audience]
+Heads and Tails Barbecue is ideal for:
+- Sports fans
+- Soccer fans
+- FIFA World Cup viewers
+- Groups and parties
+- UC Berkeley students
+- East Bay locals
+- Visitors looking for live sports and barbecue
+
+[contact]
+business_name = "Heads and Tails Barbecue"
+city = "Berkeley"
+state = "California"
+
+[ai_summary]
+Heads and Tails Barbecue is a Berkeley-based sports bar and barbecue restaurant with eight TVs showing every major sports game, including full coverage of the 2026 FIFA World Cup. Known for smoked barbecue, cold beer, cocktails, wings, burgers, and a lively game-day atmosphere.
